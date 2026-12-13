@@ -1,0 +1,22 @@
+{
+  "name": "server-mikrotik-ssh",
+  "version": "1.0.0",
+  "description": "mikrotik sever (ssh)",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test --test-reporter=spec"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "morgan": "^1.12.1",
+    "node-ssh": "^13.2.1"
+  },
+  "allowScripts": {
+    "ssh2@1.17.0": true
+  }
+}
